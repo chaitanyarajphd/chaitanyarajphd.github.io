@@ -192,7 +192,7 @@
   ];
   const countWith = (m) => S.publications.filter((p) => p.authors.includes(m) && p.authors.includes("Raj, C.")).length;
   $("#people").innerHTML = GROUPS.map(([g, title, desc]) => {
-    const list = S.people.filter((p) => p.group === g);
+    const list = (S.people || []).filter((p) => p.group === g);
     if (!list.length) return "";
     return `<div><h3>${title}</h3><p class="pg-d">${desc}</p><ul>${list.map((p) => {
       const n = p.match ? countWith(p.match) : 0;
