@@ -20,7 +20,7 @@ window.SITE = {
     linkedin: "https://www.linkedin.com/in/chaitanya-raj-8bb1a2297/",
     scholar: "https://scholar.google.com/citations?user=_9G_vBkAAAAJ&hl=en",
     researchgate: "https://www.researchgate.net/profile/Chaitanya-Raj",
-    github: "https://github.com/chaitanyaraj238",
+    github: "https://github.com/chaitanyarajphd",
     orcid: "https://orcid.org/0009-0007-3732-2432",
     cv: "assets/docs/Chaitanya_Raj_CV.pdf",
     lab: "https://www.fzp.czu.cz/en/r-9409-science-research/r-9674-leading-research-groups/r-23077-aquarius-research-lab/r-23078-about",
@@ -56,8 +56,8 @@ window.SITE = {
      pinned:  repository names to show first, in this order.
      ------------------------------------------------------------------ */
   code: {
-    githubUser: "chaitanyaraj238",
-    exclude: ["chaitanyaraj238.github.io", "chaitanyaraj.github.io"],
+    githubUser: "chaitanyarajphd",
+    exclude: ["chaitanyarajphd.github.io", "chaitanyaraj238.github.io", "chaitanyaraj.github.io"],
     pinned: [],
     showForks: false
   },
