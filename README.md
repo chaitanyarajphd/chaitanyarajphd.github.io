@@ -3,7 +3,7 @@
 Personal research portfolio/website of **Chaitanya Raj**, PhD researcher in computational hydrological modelling,
 AQUARIUS Research Lab, Czech University of Life Sciences Prague.
 
-Live site: https://chaitanyaraj238.github.io/
+Live site: https://chaitanyarajphd.github.io/
 
 A plain static site (HTML, CSS, JavaScript). No build step, no dependencies to install.
 GitHub Pages serves it directly from the root of the `main` branch.
