@@ -215,29 +215,6 @@ window.SITE = {
     }
   ],
 
-  /* ------------------------------------------------------------------
-     PEOPLE. group: "supervision" | "coauthor" | "lab"
-     For co-authors, "match" is how their name appears in author strings;
-     the site counts shared outputs automatically.
-     Only people supported by the CV, publications or the lab website.
-     ------------------------------------------------------------------ */
-  people: [
-    { name: "Dr. Oldřich Rakovec", group: "supervision", role: "PhD supervisor", org: "AQUARIUS Research Lab, CZU Prague", url: "https://home.czu.cz/rakovec" },
-    { name: "Dr. R. Maheswaran", group: "supervision", role: "JRF supervisor (2025–26)", org: "IIT Hyderabad", url: null },
-    { name: "Dr. Saran Aadhar", group: "supervision", role: "Project supervisor (2025)", org: "IIT Jodhpur", url: null },
-    { name: "Dr. Somil Swarnkar", group: "supervision", role: "MS thesis supervisor; co-author", org: "IISER Bhopal", url: null },
-    { name: "Dr. Vikrant Jain", group: "supervision", role: "Internship supervisor (2024)", org: "IIT Gandhinagar", url: null },
-    { name: "Dr. Komal Rani", group: "supervision", role: "Internship supervisor (2023)", org: "CSIR–NIO, Goa", url: null },
-
-    { name: "Dr. Somil Swarnkar", group: "coauthor", role: "Co-author", match: "Swarnkar, S.", org: "IISER Bhopal", url: null },
-    { name: "Dr. Vikas Poonia", group: "coauthor", role: "Co-author", match: "Poonia, V.", org: "Centre of Excellence in Water Management, MANIT Bhopal", url: null },
-    { name: "Vaishnavi Sahu", group: "coauthor", role: "Co-author", match: "Sahu, V.", org: "IISER Bhopal", url: null },
-    // TODO: add the remaining "et al." co-authors of the 2025 and 2026 papers here.
-
-    { name: "Devvrat Yadav", group: "lab", role: "PhD researcher, rapidly developing hydroclimatic extremes", org: "AQUARIUS Research Lab", url: "https://home.czu.cz/yadavd" },
-    { name: "Ray Kettaren", group: "lab", role: "PhD researcher, climate change and hydrological extremes", org: "AQUARIUS Research Lab", url: "https://home.czu.cz/kettaren" },
-    { name: "Vít Šťovíček", group: "lab", role: "PhD researcher, spatiotemporal drought dynamics", org: "AQUARIUS Research Lab", url: "https://orcid.org/0000-0002-4997-8056" }
-  ],
 
   /* ------------------------------------------------------------------
      MAP PLACES. Each place can hold several entries of different kinds.
