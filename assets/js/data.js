@@ -22,7 +22,7 @@ window.SITE = {
     researchgate: "https://www.researchgate.net/profile/Chaitanya-Raj",
     github: "https://github.com/chaitanyarajphd",
     orcid: "https://orcid.org/0009-0007-3732-2432",
-    cv: "assets/docs/Chaitanya_Raj_CV.pdf",
+    cv: null,
     lab: "https://www.fzp.czu.cz/en/r-9409-science-research/r-9674-leading-research-groups/r-23077-aquarius-research-lab/r-23078-about",
     labPeople: "https://www.fzp.czu.cz/en/r-9409-science-research/r-9674-leading-research-groups/r-23077-aquarius-research-lab/r-23079-people",
     labPublications: "https://www.fzp.czu.cz/en/r-9409-science-research/r-9674-leading-research-groups/r-23077-aquarius-research-lab/r-23085-publications",
