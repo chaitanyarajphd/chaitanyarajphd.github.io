@@ -43,10 +43,10 @@ window.SITE = {
   rivers: [
     { id: "vltava", river: "Vltava", place: "Prague", link: "Where I work now",
       candidates: [[50.09, 14.41], [50.10, 14.40], [50.05, 14.41], [50.12, 14.39], [50.00, 14.40]] },
-    { id: "narmada", river: "Narmada", place: "Narmadapuram, Madhya Pradesh", link: "The state of my MS thesis",
-      candidates: [[22.77, 77.72], [22.76, 77.70], [22.78, 77.75], [22.80, 77.68], [22.74, 77.78]] },
-    { id: "yamuna", river: "Yamuna", place: "Delhi", link: "A city in my compound-event research",
-      candidates: [[28.63, 77.25], [28.66, 77.24], [28.58, 77.27], [28.70, 77.23], [28.55, 77.30]] }
+    { id: "ganga", river: "Ganga", place: "Patna, Bihar", link: "India’s largest river basin",
+      candidates: [[25.62, 85.14], [25.61, 85.20], [25.64, 85.05], [25.59, 85.30], [25.66, 84.95]] },
+    { id: "godavari", river: "Godavari", place: "Bhadrachalam, Telangana", link: "India’s largest peninsular river",
+      candidates: [[17.67, 80.89], [17.66, 80.87], [17.69, 80.91], [17.64, 80.86], [17.72, 80.92]] }
   ],
 
   /* ------------------------------------------------------------------
