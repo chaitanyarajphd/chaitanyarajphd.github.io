@@ -201,7 +201,8 @@
     }).join("")}</ul></div>`;
   }).join("");
 
-  /* ---------- timeline ---------- */
+  /* ---------- timeline (skipped if its section was removed) ---------- */
+  if ($("#timeline")) {
   const KIND = { position: "Position", education: "Education", talk: "Talk", publication: "Publication", training: "Workshop / field work" };
   const tl = S.timeline.slice().sort((a, b) => b.date.localeCompare(a.date));
   $("#timeline").innerHTML = tl.map((t) => `
@@ -213,8 +214,10 @@
   $("#training-toggle").addEventListener("change", (e) => {
     $$('.tl[data-kind="training"]').forEach((el) => (el.hidden = !e.target.checked));
   });
+  }
 
-  /* ---------- workflow ---------- */
+  /* ---------- workflow (skipped if its section was removed) ---------- */
+  if ($("#flow-panel")) {
   const FLOW = [
     { t: "Acquire data", d: "Station and gridded climate records, satellite imagery and the indices derived from them.", tools: ["Precipitation and temperature records", "Sentinel-2", "Landsat 8", "Google Earth Engine"] },
     { t: "Process and clean", d: "Reproducible scripts to clean, subset, regrid and combine datasets, from single sites to national scale.", tools: ["Python", "R", "MATLAB", "Google Earth Engine", "SNAP", "ENVI", "Linux"] },
@@ -239,6 +242,7 @@
   });
   showStep(0);
 
+  }
   /* ---------- contact profiles ---------- */
   const L = S.links;
   $("#profiles").innerHTML = [
