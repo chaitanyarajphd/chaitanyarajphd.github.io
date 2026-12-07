@@ -122,19 +122,12 @@
         </div>
         <span class="live-status" id="live-status">Loading</span>
       </div>
-      <div class="console-row">
-        <div class="river-tabs" id="river-tabs" role="tablist" aria-label="Choose a river"></div>
-        <div class="strip-toggle" id="strip-toggle" role="group" aria-label="Show in the top strip" hidden>
-          <button type="button" data-m="rain" aria-pressed="true">Rain</button>
-          <button type="button" data-m="temp" aria-pressed="false">Temperature</button>
-        </div>
-      </div>
+      <div class="river-tabs" id="river-tabs" role="tablist" aria-label="Choose a river"></div>
       <div class="live-stage loading" id="live-stage">
         <canvas id="live-canvas" role="img" aria-label="Ensemble river discharge forecast"></canvas>
         <p class="live-loading">Fetching today’s ensemble forecast…</p>
       </div>
       <div class="live-legend" aria-hidden="true">
-        <span class="ll ll-rain" id="ll-strip" hidden>ECMWF rainfall</span>
         <span class="ll ll-past">Recent simulated flow</span>
         <span class="ll ll-mem">Ensemble members</span>
         <span class="ll ll-band">50% and 80% ranges</span>
@@ -145,7 +138,6 @@
         <div><dt>Today</dt><dd><b id="rd-now">–</b> m³/s</dd></div>
         <div><dt>Median in 10 days</dt><dd><b id="rd-d10">–</b> m³/s<span id="rd-d10-sub"></span></dd></div>
         <div><dt>Uncertainty growth</dt><dd><b id="rd-spread">–</b><span id="rd-spread-sub"></span></dd></div>
-        <div id="rd-rain-box" hidden><dt id="rd-rain-label">Rain next 7 days</dt><dd><b id="rd-rain">–</b> <small id="rd-rain-unit">mm</small><span>ECMWF ensemble median</span></dd></div>
         <div><dt>Ensemble members</dt><dd><b id="rd-members">–</b></dd></div>
       </dl>
       <figcaption class="live-src" id="live-src">Loading data from the Copernicus Global Flood Awareness System…</figcaption>
